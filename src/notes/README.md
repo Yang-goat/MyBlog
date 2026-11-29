@@ -29,6 +29,11 @@ actions:
     icon: music
     type: default
 
+  - text: 游戏随笔
+    link: /notes/games/
+    icon: gamepad
+    type: default
+
   - text: 数学建模专题
     link: /notes/mathematical-modeling/
     icon: graduation-cap
@@ -112,6 +117,13 @@ highlights:
       - title: 进入音乐目录
         icon: music
         link: /notes/music/
+
+  - header: 游戏随笔
+    features:
+      - title: 《狂热运输 3》货运攻略与工厂配方图
+        icon: gamepad
+        details: 查城市需求上限、各阶段运输与集散方案，以及每座工厂的配方。
+        link: /notes/games/transport-fever-3-cargo.html
 
   - header: 数学建模专题
     description: 数学建模专题会持续更新题目分析、论文写作与竞赛思路相关内容。

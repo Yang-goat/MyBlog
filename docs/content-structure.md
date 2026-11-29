@@ -53,7 +53,8 @@ src/
 │   ├── computing/                         # 计算机随记
 │   ├── programming-languages/             # 程序设计语言随笔
 │   ├── web-development/                   # 前端随笔
-│   └── music/                             # 音乐
+│   ├── music/                             # 音乐
+│   └── games/                             # 游戏随笔
 ├── software-tools/                        # 软件工具
 │   ├── version-control/                   # 版本控制
 │   │   └── git/

@@ -118,6 +118,11 @@ export default navbar([
         icon: "music",
         link: "/notes/music/",
       },
+      {
+        text: "游戏随笔",
+        icon: "gamepad",
+        link: "/notes/games/",
+      },
     ],
   },
   {

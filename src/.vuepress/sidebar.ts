@@ -875,6 +875,11 @@ export default sidebar({
     "mixes.html"
   ],
 
+  // 游戏随笔
+  "/notes/games/": [
+    "transport-fever-3-cargo.html"
+  ],
+
   // Git
   "/software-tools/version-control/git/": [
     "git-installation-and-github-ssh.html",
