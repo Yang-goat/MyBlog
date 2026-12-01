@@ -84,6 +84,9 @@ importers:
       sass-embedded:
         specifier: ^1.100.0
         version: 1.100.0
+      vite:
+        specifier: 8.0.16
+        version: 8.0.16(@types/node@24.13.1)(esbuild@0.28.0)(sass-embedded@1.100.0)(sass@1.100.0)(terser@5.50.0)(yaml@2.9.0)
       vue:
         specifier: ^3.5.35
         version: 3.5.35(typescript@5.9.3)

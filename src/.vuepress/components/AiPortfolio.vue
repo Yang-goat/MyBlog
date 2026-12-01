@@ -5,6 +5,14 @@ import KineticKnot from "./portfolio/KineticKnot.vue";
 
 const projects = [
   {
+    slug: "estuary-lines",
+    title: "湾区调度局",
+    type: "城市交通 · 模拟经营",
+    action: "接管交通局",
+    alt: "鹤湾两岸的客货运线路、沿河街区与调度工作台",
+    intro: "从一条老公交线起步。让两岸居民通勤、让工厂的货物抵港，再决定下一片街区建在哪里。",
+  },
+  {
     slug: "hex-mahjong",
     title: "海克斯麻将",
     type: "桌游工具",
