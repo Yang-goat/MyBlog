@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#173d37" />
+    <title>湾区调度局 · 鹤湾交通规划</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <header class="masthead">
+      <div class="mast-inner">
+        <div class="agency">
+          <span class="agency-emblem" aria-hidden="true"><i></i><i></i><i></i></span>
+          <div class="agency-type">
+            <h1>湾区调度局</h1>
+            <span lang="en">Bay Transit Authority</span>
+          </div>
+        </div>
+        <dl class="ledger" aria-label="城市经营数据">
+          <div><dt>运营月份</dt><dd id="month">01 / 24</dd></div>
+          <div><dt>可用资金 <small>万元</small></dt><dd id="cash">—</dd></div>
+          <div><dt>城市人口</dt><dd id="population">—</dd></div>
+        </dl>
+        <nav class="utility" aria-label="游戏菜单">
+          <button id="help" type="button"><i class="ico help-ico" aria-hidden="true">?</i><span>玩法</span></button>
+          <button id="new-game" type="button"><i class="ico reset-ico" aria-hidden="true">↺</i><span>新局</span></button>
+          <a href="../ai-portfolio/" aria-label="返回 AI 作品集"><span>作品集</span><i class="ico return-ico" aria-hidden="true">↗</i></a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="workspace">
+      <div class="chart-column">
+        <section class="chart-sheet" aria-labelledby="chart-title">
+          <header class="chart-head">
+            <h2 id="chart-title"><span class="map-sign" aria-hidden="true"></span>鹤湾交通图</h2>
+            <div class="chart-tools" role="group" aria-label="地图操作">
+              <div class="tool-pair">
+                <button id="tool-inspect" type="button" aria-pressed="true"><i class="inspect-ico" aria-hidden="true"></i>查看</button>
+                <button id="tool-build" type="button" aria-pressed="false"><i class="build-ico" aria-hidden="true">＋</i>建线</button>
+              </div>
+              <button id="layer" type="button" aria-pressed="false"><i class="layer-ico" aria-hidden="true"></i>流量</button>
+            </div>
+          </header>
+          <div class="map-pane">
+            <div class="map-scroll">
+              <canvas id="map" width="1000" height="640" aria-label="鹤湾交互交通图，点击片区或线路查看详情，也可使用调度面板选择站点。">浏览器需要支持 Canvas 才能显示交通图。</canvas>
+            </div>
+            <footer class="map-key">
+              <ul class="mode-key" aria-label="交通图例">
+                <li><i class="swatch bus" aria-hidden="true"></i>公交</li>
+                <li><i class="swatch rail" aria-hidden="true"></i>铁路</li>
+                <li><i class="swatch ferry" aria-hidden="true"></i>渡轮</li>
+              </ul>
+              <ul class="flow-key" aria-label="线路运力占用率">
+                <li>运力占用</li>
+                <li><i class="swatch light-load" aria-hidden="true"></i>&lt;55%</li>
+                <li><i class="swatch steady-load" aria-hidden="true"></i>55–84%</li>
+                <li><i class="swatch high-load" aria-hidden="true"></i>≥85%</li>
+              </ul>
+              <label class="zoom-option"><input type="checkbox" id="map-zoom" /><span>放大地图</span></label>
+            </footer>
+          </div>
+        </section>
+
+        <section class="report-sheet" aria-labelledby="report-title">
+          <div class="section-heading"><span class="chart-ico" aria-hidden="true"><i></i><i></i><i></i></span><h2 id="report-title">经营月报</h2></div>
+          <div id="report"></div>
+        </section>
+      </div>
+
+      <aside class="desk" aria-label="交通调度台">
+        <section id="panel" class="panel-sheet" aria-label="当前调度操作"></section>
+        <section class="advance-strip">
+          <button class="advance-button" id="next-month" type="button"><span>结算本月</span><i aria-hidden="true">→</i></button>
+        </section>
+        <details class="contract-sheet" open>
+          <summary><span class="brief-ico" aria-hidden="true"></span>城市委托<i class="chevron" aria-hidden="true"></i></summary>
+          <div id="contracts"></div>
+        </details>
+      </aside>
+    </main>
+    <div id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+    <dialog id="dialog" aria-label="调度局对话框"></dialog>
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>
